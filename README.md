@@ -1,8 +1,4 @@
-# Mohammed Aaiz
-
-AI and Machine Learning
-
-[▶ Play the 3D wave film · 6 seconds](https://github.com/Mohammed-Aaiz/Mohammed-Aaiz/blob/main/assets/profile-wave.mp4)
+<a href="https://github.com/Mohammed-Aaiz/Mohammed-Aaiz/blob/main/assets/profile-wave.mp4"><img src="https://raw.githubusercontent.com/Mohammed-Aaiz/Mohammed-Aaiz/main/assets/wave-loop.gif" width="100%" alt="Mohammed Aaiz — AI and Machine Learning. Animated 3D waves." /></a>
 
 <p align="center">
   <b>Turning curiosity into code, one experiment at a time.</b><br />
@@ -18,7 +14,7 @@ AI and Machine Learning
 <img src="https://raw.githubusercontent.com/Mohammed-Aaiz/Mohammed-Aaiz/main/assets/section-about.svg" width="100%" alt="01 — The person behind the code" />
 
 <p align="center">
-  <picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Mohammed-Aaiz/Mohammed-Aaiz/main/assets/about-mobile.svg" /><img src="https://raw.githubusercontent.com/Mohammed-Aaiz/Mohammed-Aaiz/main/assets/about.svg" width="100%" alt="I'm Mohammed Aaiz, an AI and ML developer based in India. I learn by building and explore intelligent systems, computer vision, and useful software." /></picture>
+  <picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Mohammed-Aaiz/Mohammed-Aaiz/main/assets/about-mobile.svg" /><img src="https://raw.githubusercontent.com/Mohammed-Aaiz/Mohammed-Aaiz/main/assets/about.svg" width="100%" alt="I'm Mohammed Aaiz, an AI and ML developer based in India. I learn by building and explore AI and machine learning." /></picture>
 </p>
 
 <img src="https://raw.githubusercontent.com/Mohammed-Aaiz/Mohammed-Aaiz/main/assets/section-stack.svg" width="100%" alt="02 — My digital toolbox" />
