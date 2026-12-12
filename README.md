@@ -1,11 +1,8 @@
-<p align="center">
-  <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="assets/hero-depth.png" />
-    <img src="assets/hero-depth.gif" width="100%" alt="Mohammed Aaiz — AI and machine learning. An animated perspective grid and lights." />
-  </picture>
-</p>
+# Mohammed Aaiz
 
-<h3 align="center">Artificial Intelligence &nbsp;✦&nbsp; Machine Learning</h3>
+AI and Machine Learning
+
+[▶ Play the 3D wave film · 6 seconds](https://github.com/Mohammed-Aaiz/Mohammed-Aaiz/blob/main/assets/profile-wave.mp4)
 
 <p align="center">
   <b>Turning curiosity into code, one experiment at a time.</b><br />
