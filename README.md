@@ -1,11 +1,11 @@
 <p align="center">
   <picture>
     <source media="(prefers-reduced-motion: reduce)" srcset="assets/hero-depth.png" />
-    <img src="assets/hero-depth.gif" width="100%" alt="Mohammed Aaiz — AI, machine learning, and computer vision. An animated perspective grid and lights." />
+    <img src="assets/hero-depth.gif" width="100%" alt="Mohammed Aaiz — AI and machine learning. An animated perspective grid and lights." />
   </picture>
 </p>
 
-<h3 align="center">Artificial Intelligence &nbsp;✦&nbsp; Machine Learning &nbsp;✦&nbsp; Computer Vision</h3>
+<h3 align="center">Artificial Intelligence &nbsp;✦&nbsp; Machine Learning</h3>
 
 <p align="center">
   <b>Turning curiosity into code, one experiment at a time.</b><br />
