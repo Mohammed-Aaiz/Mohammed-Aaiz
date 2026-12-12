@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/Mohammed-Aaiz/Mohammed-Aaiz/main/assets/hero.svg" />
-    <img src="https://raw.githubusercontent.com/Mohammed-Aaiz/Mohammed-Aaiz/main/assets/hero.gif" width="100%" alt="Mohammed Aaiz — AI and ML developer from India. An animated neon neural globe. Teaching machines. Training myself." />
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/hero-depth.png" />
+    <img src="assets/hero-depth.gif" width="100%" alt="Mohammed Aaiz — AI, machine learning, and computer vision. An animated perspective grid and lights." />
   </picture>
 </p>
 
