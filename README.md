@@ -106,7 +106,7 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/mohammed-aaiz-73929b324/"><img src="https://raw.githubusercontent.com/Mohammed-Aaiz/Mohammed-Aaiz/main/assets/link-linkedin.svg" width="170" alt="Connect on LinkedIn" /></a>
+  <a href="https://www.linkedin.com/in/mohammed-aaiz/"><img src="https://raw.githubusercontent.com/Mohammed-Aaiz/Mohammed-Aaiz/main/assets/link-linkedin.svg" width="170" alt="Connect on LinkedIn" /></a>
   <a href="https://www.kaggle.com/mohammedaaiz"><img src="https://raw.githubusercontent.com/Mohammed-Aaiz/Mohammed-Aaiz/main/assets/link-kaggle.svg" width="170" alt="Find me on Kaggle" /></a>
   <a href="mailto:aaizmoh9@gmail.com"><img src="https://raw.githubusercontent.com/Mohammed-Aaiz/Mohammed-Aaiz/main/assets/link-email.svg" width="170" alt="Email aaizmoh9@gmail.com" /></a>
   <a href="https://www.instagram.com/aaizmoh9/"><img src="https://raw.githubusercontent.com/Mohammed-Aaiz/Mohammed-Aaiz/main/assets/link-instagram.svg" width="170" alt="Follow on Instagram" /></a>
